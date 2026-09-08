@@ -192,19 +192,6 @@ Typical outputs:
 - Skill memory: `outputs/dynamic_memory/<experiment_name>/<env>_reflections.json`
 - Search retriever logs: `outputs/logs/search_retriever/`
 
-## Citation
-
-If you find this project useful, please cite UCOB.
-
-```bibtex
-@article{tu2026ucob,
-  title={UCOB: Learning to Utilize and Evolve Agentic Skills via Credit-Aware On-Policy Bidirectional Self-Distillation},
-  author={Tu, Songjun and Xu, Chengdong and Zhang, Qichao and Ma, Yiwen and Zhang, Yaocheng and Li, Linjing and Li, Dong and Lan, Xiangyuan and Zhao, Dongbin},
-  journal={arXiv preprint arXiv:2606.29502},
-  year={2026}
-}
-```
-
 ## Acknowledgement
 
 This project builds on [verl-agent](https://github.com/langfengQ/verl-agent), [veRL](https://github.com/volcengine/verl), [ALFWorld](https://github.com/alfworld/alfworld), [WebShop](https://github.com/princeton-nlp/WebShop), [SkillRL](https://github.com/aiming-lab/SkillRL), [Search-R1](https://github.com/PeterGriffinJin/Search-R1), and [SDAR](https://github.com/ZJU-REAL/SDAR). We thank the authors of those projects.
